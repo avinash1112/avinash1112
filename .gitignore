@@ -1,0 +1,13 @@
+# Local app deployment config
+.env
+.env.*
+!.env.example
+
+# Local/editor noise
+.DS_Store
+__MACOSX/
+._*
+__pycache__/
+
+# Local Docker Compose overrides
+compose.override.yaml
